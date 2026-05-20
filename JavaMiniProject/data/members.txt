@@ -1,0 +1,4 @@
+MB001,Bharadhwaj Reddy,gbharadhwajreddy@gmail.com,9658741254,Hyd,2025-12-02,true
+MB002,John\,john@gmail.com,9856214785,Hyd,2025-12-02,true
+MB003,A,a@gmail.com,9856254781,Waranagal,2025-12-02,true
+MB004,Venky,venky@gmail.com,9874589654,Hyd,2025-12-02,true
